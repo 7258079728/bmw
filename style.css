@@ -1,0 +1,683 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  
+  body {
+    height: 100vh;
+    width: 100vw;
+    background-image: url(https://bmw.scene7.com/is/image/BMW/X7_3000x3000:16to7?fmt=webp&wid=2560&hei=1120);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    max-height: 560px;
+  }
+  
+  .header {
+    height: 84px;
+    width: 100%;
+  
+    /* Center-box  */
+  
+    .center-box {
+      height: 100%;
+      width: 85%;
+      /* background-color: lightblue; */
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid white;
+    }
+  
+    /* Nav -box-1 */
+  
+    .box1 {
+      height: 100%;
+      width: 50%;
+      /* background-color: lightsalmon; */
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .box1 a:hover {
+      color: rgb(238, 231, 231);
+      text-decoration: 3.7px solid underline #1c69d4;
+      text-underline-offset: 32px;
+    }
+  
+    a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+    }
+  
+    /* ----------------Nav box-2 --------------------*/
+  
+    .box2 {
+      height: 100%;
+      width: 500px;
+      /* background-color: red; */
+      display: flex;
+      align-items: center;
+      justify-content: end;
+      gap: 35px;
+    }
+  
+    .box2 a i:hover {
+      color: rgb(238, 231, 231);
+      text-decoration: 3.7px solid underline #1c69d4;
+      text-underline-offset: 32px;
+    }
+  }
+  
+  /* Section 1 */
+  
+  .section1 {
+    width: 1088px;
+    /* background-color: red; */
+    height: 476px;
+    overflow: hidden;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* flex-direction: row-reverse; */
+  
+    /* ! Call logo */
+  
+    .call {
+      height: 50px;
+      width: 50px;
+      border-radius: 50%;
+      background-color: white;
+      margin-left: 1080px;
+      margin-top: 250px;
+      z-index: 999;
+      position: fixed;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: medium;
+      box-shadow: 0.4px 0.4px 1px rgb(182, 181, 181),
+        -0.4px -0.4px 6px rgb(177, 176, 176);
+    }
+  
+    /* Section 1 child */
+  
+    .section1-child {
+      margin-top: 90px;
+      height: 470px;
+      width: 453px;
+      display: flex;
+      flex-direction: column;
+  
+      /* background-color: rgb(0, 55, 255); */
+    }
+  
+    .sec1-child1 {
+      color: white;
+      letter-spacing: 10px;
+    }
+  
+    .sec1-child2 {
+      color: white;
+      font-size: 200px;
+    }
+  
+    .sec1-child3 {
+      color: white;
+      font-size: 30px;
+    }
+  
+    button {
+      background-color: #1c69d4;
+      color: white;
+      width: 157px;
+      height: 52px;
+      font-size: 17px;
+      border: none;
+      border-radius: 5px;
+      margin-top: 30px;
+    }
+  
+    button:hover {
+      background-color: #0649a6;
+      cursor: pointer;
+    }
+  }
+  
+  /* Section 2 */
+  
+  .section2 {
+    width: 100%;
+    height: 400px;
+    margin-top: 50px;
+  
+    .section2-child {
+      width: 85%;
+      height: 100%;
+      margin: auto;
+    }
+  
+    .sec2-child1 {
+      margin: auto;
+      /* background-color: green; */
+      font-size: 30px;
+      font-weight: 100;
+      display: flex;
+  
+      justify-content: center;
+    }
+  
+    .sec2-child2 {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 40px;
+    }
+  
+    .box {
+      /* background-color: lightcoral; */
+      height: 210px;
+      width: 370px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 30px;
+  
+      .box1-child1 {
+        font-size: 60px;
+      }
+  
+      .box1-child2 {
+        font-size: 30px;
+      }
+  
+      button {
+        height: 50px;
+        width: 140px;
+        border: black solid 1px;
+        border-radius: 5px;
+        font-size: 16px;
+        letter-spacing: 1px;
+        background-color: white;
+      }
+  
+      button:hover {
+        border: black solid 2px;
+        cursor: pointer;
+      }
+    }
+  
+    .box2 {
+      /* background-color: lightseagreen; */
+      height: 210px;
+      width: 370px;
+    }
+  
+    .box3 {
+      /* background-color: lightgreen; */
+      height: 210px;
+      width: 370px;
+    }
+  }
+  
+  /* Section 3 */
+  
+  .section3 {
+    height: 426px;
+    width: 100%;
+    background-image: url(https://bmw.scene7.com/is/image/BMW/X5-7:3to1?fmt=webp&wid=2560&hei=853);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    overflow: hidden;
+  
+    /* Section 1 child */
+  
+    .section3-child {
+      margin-top: 40px;
+      height: 470px;
+      width: 453px;
+      display: flex;
+      flex-direction: column;
+      margin-left: 100px;
+  
+      /* background-color: rgb(0, 55, 255); */
+    }
+  
+    .sec3-child1 {
+      color: white;
+      letter-spacing: 10px;
+    }
+  
+    .sec3-child2 {
+      color: white;
+      font-size: 200px;
+    }
+  
+    .sec3-child3 {
+      color: white;
+      font-size: 30px;
+    }
+  
+    button {
+      background-color: transparent;
+      color: white;
+      width: 257px;
+      height: 52px;
+      font-size: 17px;
+      border: white 1px solid;
+      border-radius: 5px;
+      margin-top: 30px;
+    }
+  
+    button:hover {
+      border: 2px white solid;
+      cursor: pointer;
+    }
+  }
+  
+  /* section 4 */
+  
+  .section4 {
+    height: 426px;
+    width: 100%;
+    background-image: url(https://bmw.scene7.com/is/image/BMW/DI21_000048047_3000_3000:3to1?fmt=webp&wid=2560&hei=853);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    overflow: hidden;
+    margin-top: 50px;
+  
+    /* Section 1 child */
+  
+    .section4-child {
+      margin-top: 40px;
+      height: 470px;
+      width: 453px;
+      display: flex;
+      flex-direction: column;
+      margin-left: 100px;
+  
+      /* background-color: rgb(0, 55, 255); */
+    }
+  
+    .sec4-child1 {
+      color: white;
+      letter-spacing: 10px;
+    }
+  
+    .sec4-child2 {
+      color: white;
+      font-size: 200px;
+    }
+  
+    .sec4-child3 {
+      color: white;
+      font-size: 30px;
+    }
+  
+    button {
+      background-color: transparent;
+      color: white;
+      width: 257px;
+      height: 52px;
+      font-size: 17px;
+      border: white 1px solid;
+      border-radius: 5px;
+      margin-top: 30px;
+    }
+  
+    button:hover {
+      border: 2px white solid;
+      cursor: pointer;
+    }
+  }
+  
+  /* -----------Section 5-------------- */
+  
+  .section5 {
+    height: 426px;
+    width: 100%;
+    background-image: url(https://bmw.scene7.com/is/image/BMW/x3-mobile-banner-image-1:3to1?fmt=webp&wid=2560&hei=853);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    overflow: hidden;
+    margin-top: 50px;
+  
+    /* Section 1 child */
+  
+    .section5-child {
+      margin-top: 40px;
+      height: 470px;
+      width: 453px;
+      display: flex;
+      justify-content: center;
+      flex-direction: column;
+      margin-left: 100px;
+  
+      /* background-color: rgb(0, 55, 255); */
+    }
+  
+    /* .sec5-child1 {
+      color: white;
+      letter-spacing: 10px;
+    }
+  
+    .sec5-child2 {
+      color: white;
+      font-size: 200px;
+    } */
+  
+    .sec5-child3 {
+      color: white;
+      font-size: 30px;
+    }
+  
+    button {
+      background-color: transparent;
+      color: white;
+      width: 257px;
+      height: 52px;
+      font-size: 17px;
+      border: white 1px solid;
+      border-radius: 5px;
+      margin-top: 30px;
+    }
+  
+    button:hover {
+      border: 2px white solid;
+      cursor: pointer;
+    }
+  }
+  
+  /* =============section 6============== */
+  
+  .section6 {
+    height: 426px;
+    width: 100%;
+    background-image: url(https://bmw.scene7.com/is/image/BMW/iX_Banner1:3to1?fmt=webp&wid=1504&hei=501);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    overflow: hidden;
+    margin-top: 50px;
+  
+    /* Section 1 child */
+  
+    .section6-child {
+      margin-top: 40px;
+      height: 470px;
+      width: 553px;
+      display: flex;
+      justify-content: center;
+      flex-direction: column;
+      margin-left: 100px;
+  
+      /* background-color: rgb(0, 55, 255); */
+    }
+  
+    /* .sec6-child1 {
+      color: white;
+      letter-spacing: 10px;
+    }
+  
+    .sec6-child2 {
+      color: white;
+      font-size: 200px;
+    } */
+  
+    .sec6-child3 {
+      color: white;
+      font-size: 27px;
+      margin-bottom: 25px;
+    }
+    .sec6-child33 {
+      color: white;
+      font-size: 20px;
+      font-weight: 100;
+    }
+  
+    button {
+      background-color: transparent;
+      color: white;
+      width: 257px;
+      height: 52px;
+      font-size: 17px;
+      border: white 1px solid;
+      border-radius: 5px;
+      margin-top: 30px;
+    }
+  
+    button:hover {
+      border: 2px white solid;
+      cursor: pointer;
+    }
+  }
+  
+  /* =============section 7============== */
+  
+  .section7 {
+    height: 500px;
+    width: 100%;
+    /* background-color: red; */
+    margin-top: 40px;
+    border-bottom: 1px solid gray;
+  
+    .section7-child {
+      margin: auto;
+      height: 90%;
+      width: 90%;
+      /* background-color: yellow; */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+  
+    .box1-image {
+      height: 351px;
+      width: 624px;
+    }
+  
+    .section7-box2 {
+      height: 100%;
+      /* background-color: pink; */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+  
+    .box2-child {
+      height: 50%;
+      width: 100%;
+      /* background-color: green; */
+      padding: 50px;
+  
+      h2 {
+        font-weight: 100;
+        font-size: 30px;
+      }
+  
+      p {
+        font-size: 20px;
+        line-height: 30px;
+        color: gray;
+        font-weight: 100;
+        margin: 20px 0px;
+      }
+  
+      a {
+        text-decoration: none;
+        font-size: 17px;
+        color: black;
+      }
+  
+      a:hover {
+        color: #1c69d4;
+      }
+    }
+  }
+  
+  /* =====Footer======== */
+  
+  .model {
+    height: 100px;
+    width: 100%;
+    /* background-color: red; */
+    display: flex;
+    align-items: center;
+  
+    p {
+      margin-left: 70px;
+      margin-right: 20px;
+      color: rgb(52, 51, 51);
+      font-size: 12px;
+    }
+  
+    a {
+      color: black;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    a:hover {
+      color: #1c69d4;
+    }
+  }
+  
+  /* ===== Main-Footer======== */
+  
+  .main-footer {
+    width: 100%;
+    height: 400px;
+    background-color: rgb(244, 244, 244);
+    overflow: hidden;
+  
+    /* =============Footer child 1============= */
+    .footer-child1 {
+      margin: 70px 90px;
+      /* background-color: lightgreen; */
+      width: 85%;
+      height: 40%;
+      display: flex;
+      align-items: center;
+  
+      a {
+        text-decoration: none;
+        color: rgb(51, 50, 50);
+        margin-bottom: 20px;
+        font-weight: 600;
+      }
+  
+      a:hover {
+        color: #1c69d4;
+      }
+  
+      p {
+        margin-bottom: 20px;
+        color: rgb(34, 32, 32);
+        font-size: 13px;
+      }
+  
+      .box1 {
+        height: 90%;
+        width: 25%;
+        /* background-color: red; */
+        display: flex;
+        flex-direction: column;
+      }
+  
+      .box2 {
+        height: 90%;
+        width: 25%;
+        /* background-color: rgb(140, 225, 29); */
+        display: flex;
+        flex-direction: column;
+      }
+  
+      .box3 {
+        height: 90%;
+        width: 25%;
+        /* background-color: rgb(93, 72, 210); */
+        display: flex;
+        flex-direction: column;
+      }
+  
+      .box4 {
+        height: 90%;
+        width: 25%;
+        /* background-color: rgb(240, 67, 217); */
+        display: flex;
+        flex-direction: column;
+      }
+    }
+  
+    /* =============Footer child 2============= */
+  
+    .footer-child2 {
+      margin: 70px 90px;
+      width: 85%;
+      height: 100px;
+      /* background-color: red; */
+      display: flex;
+      align-items: center;
+      gap: 20px;
+  
+      .social-logo {
+        font-size: 20px;
+      }
+    }
+  }
+  
+  /* <!-- ============Footer Disclaimer============ --> */
+  
+  .disc {
+    height: 100px;
+    width: 100%;
+    /* background-color: red; */
+  
+    .disc-child {
+      margin: auto;
+      /* background-color: yellow; */
+      height: 100%;
+      width: 85%;
+      display: flex;
+      justify-content: space-between;
+    }
+  
+    .disc-box1 {
+      height: 100%;
+      width: 200px;
+      /* background-color: lightcoral; */
+      display: flex;
+      align-items: center;
+      justify-content: center;
+  
+      h3 {
+        font-weight: 100;
+      }
+    }
+  
+    .disc-box2 {
+      height: 100%;
+      width: 400px;
+      /* background-color: lightcoral; */
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+  
+      a {
+        font-size: 13px;
+        text-decoration: none;
+        color: black;
+      }
+  
+      a:hover {
+        color: #1c69d4;
+      }
+    }
+  }
